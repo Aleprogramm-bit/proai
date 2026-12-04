@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProAI</title>
+    <style>
+        body {
+            background-color: #000000;
+            color: #39FF14; /* Verde neon */
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex: 1;
+        }
+
+        .content {
+            max-width: 75%;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .header img {
+            height: 60px; /* Modifica qui se vuoi il logo più grande o più piccolo */
+            width: auto;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+
+        .notes {
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .btn {
+            display: block;
+            padding: 12px 24px;
+            border: 2px solid #39FF14;
+            color: #39FF14;
+            background-color: transparent;
+            text-decoration: none;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1em;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #39FF14;
+            color: #000000;
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 0.9em;
+            border-top: 1px solid #39FF14;
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Parte sinistra: Titolo, Logo e Note -->
+        <div class="content">
+            <div class="header">
+                <h1>ProAI</h1>
+                <img src="logo.png" alt="Logo ProAI">
+            </div>
+
+            <div class="notes">
+                <p>Inserisci qui le tue note di spiegazione...</p>
+            </div>
+        </div>
+
+        <!-- Parte destra: 3 Pulsanti -->
+        <div class="sidebar">
+            <a href="x.html" class="btn">Download</a>
+            <a href="y.html" class="btn">Informazioni</a>
+            <a href="z.html" class="btn">Requisiti minimi</a>
+        </div>
+    </div>
+
+    <!-- Fondo pagina: Copyright -->
+    <footer>
+        Copyright Aleprogramm ProAI
+    </footer>
+
+</body>
+</html>
