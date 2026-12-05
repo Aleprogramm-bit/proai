@@ -1,1 +1,0 @@
-Versione 0.7 beta: funzioni base come risposte avanzate, selezione modello, rinomina chat e mostra cronologia chat
