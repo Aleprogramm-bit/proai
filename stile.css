@@ -27,6 +27,25 @@ body {
     max-width: 75%;
 }
 
+/* Impedisce alle immagini di uscire dalla pagina e ne limita l'altezza */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
+
+/* Riduce il logo in alto */
+img[src*="logo.png"] {
+    max-height: 90px;
+}
+
+/* Fa stare lo screenshot dell'app (a.png) dentro lo schermo senza tagliarlo */
+img[src*="a.png"] {
+    max-height: 45vh; /* Occupa al massimo il 45% dell'altezza dello schermo */
+    border-radius: 8px;
+}
+
 .header {
     display: flex;
     align-items: center;
